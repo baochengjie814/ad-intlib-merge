@@ -1,0 +1,12 @@
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/SKILL.md
+!/requirements.txt
+!/references/
+!/scripts/
+/scripts/*
+!/scripts/*.py
+/references/*
+!/references/*.md
